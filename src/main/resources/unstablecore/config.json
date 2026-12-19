@@ -1,0 +1,59 @@
+{
+  "kits": {
+    "clear-inventory": true,
+    "cooldown-seconds": 10,
+    "heal-on-kit": true
+  },
+  "locations": {
+    "teleport-delay-seconds": 3,
+    "build-blocks-per-tick": 4000
+  },
+  "strikes": {
+    "enabled": true,
+    "range": 100,
+    "warning-ticks": 30,
+    "max-spawns-per-tick": 25,
+    "rings": {
+      "enabled": true,
+      "cooldown-seconds": 60,
+      "rings": 3,
+      "gap": 6,
+      "spacing": 3,
+      "height": 40,
+      "power": 4.0,
+      "break-blocks": true
+    },
+    "lance": {
+      "enabled": true,
+      "cooldown-seconds": 60,
+      "power": 5.0,
+      "step": 4,
+      "per-tick": 2,
+      "break-blocks": true
+    },
+    "needles": {
+      "enabled": true,
+      "cooldown-seconds": 30,
+      "count": 60,
+      "radius": 6,
+      "height": 30,
+      "damage": 6.0,
+      "per-tick": 6
+    },
+    "skulls": {
+      "enabled": true,
+      "cooldown-seconds": 45,
+      "count": 25,
+      "radius": 7,
+      "height": 30,
+      "per-tick": 3
+    },
+    "hounds": {
+      "enabled": true,
+      "cooldown-seconds": 30,
+      "count": 6,
+      "seconds": 15,
+      "search-radius": 50
+    }
+  }
+}

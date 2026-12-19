@@ -1,0 +1,873 @@
+{
+  "_help": "Get a kit with /kit <id>. Item format: item*amount ; name=&6Text ; ench=id:level,... ; trim=pattern:material ; potion=id ; flight=1-3. '-' = empty. Edit, then /unstablecore reload.",
+  "kits": {
+    "wemmbu": {
+      "name": "Wemmbu",
+      "category": "Protagonist",
+      "description": "Elytra-mace diver: rocket up, drop with Gambit or Crucible.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=raiser:amethyst",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=sentry:amethyst",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,frost_walker:2; trim=raiser:amethyst",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; name=&5Nightrider; ench=sharpness:5,sweeping_edge:3,fire_aspect:2,looting:3,unbreaking:3,mending:1",
+        "mace; name=&bGambit; ench=wind_burst:2,density:5,fire_aspect:2,unbreaking:3,mending:1",
+        "mace; name=&cCrucible; ench=breach:4,fire_aspect:2,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "trident; name=&3Treasure; ench=riptide:3,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "parrotx2": {
+      "name": "ParrotX2",
+      "category": "Protagonist",
+      "description": "Sword and shield basics, bow and mace as backup.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=sentry:gold",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=sentry:gold",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=sentry:gold",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3; trim=sentry:gold",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "wind_charge*64"
+      ],
+      "inventory": [
+        "arrow*64",
+        "trident; ench=loyalty:3,impaling:5,unbreaking:3,mending:1",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "spokeishere": {
+      "name": "SpokeIsHere",
+      "category": "Protagonist",
+      "description": "Flight and ranged pressure: crossbow, rod and mace.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=rib:netherite",
+      "chestplate": "netherite_chestplate; name=&8Alt; ench=protection:4,unbreaking:3,mending:1; trim=flow:netherite",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=rib:netherite",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3; trim=rib:netherite",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
+        "fishing_rod; ench=unbreaking:3,mending:1",
+        "water_bucket",
+        "elytra; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "arrow*64"
+      ],
+      "inventory": [
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "flamefrags": {
+      "name": "FlameFrags",
+      "category": "Protagonist",
+      "description": "The Immortal Demon: web, then fire sword, spear or bow. Never uses a mace.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=rib:redstone",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=rib:redstone",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=rib:gold",
+      "boots": "netherite_boots; ench=protection:4,depth_strider:3,soul_speed:3,feather_falling:4,unbreaking:3,mending:1; trim=silence:gold",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; name=&6Resolve; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "netherite_spear; name=&6Cremator; ench=sharpness:5,fire_aspect:2,knockback:2,lunge:3,unbreaking:3,mending:1",
+        "bow; name=&6Incendiary; ench=power:5,flame:1,punch:1,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "cobweb*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "arrow*64"
+      ],
+      "inventory": [
+        "crossbow; name=&6Pyromania; ench=piercing:4,quick_charge:3,unbreaking:3,mending:1",
+        "netherite_sword; name=&6The Flame; ench=sharpness:5,fire_aspect:2,knockback:1,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "flint_and_steel; ench=unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "manepear": {
+      "name": "ManePear",
+      "category": "Assassin",
+      "description": "Speed and burst: pearl or wind charge into Manespear, then mace. No shield, no totem.",
+      "helmet": "netherite_helmet; name=&eManeMask; ench=protection:4,unbreaking:3,mending:1; trim=rib:resin",
+      "chestplate": "netherite_chestplate; name=&ePearPlate; ench=protection:4,unbreaking:3,mending:1; trim=eye:resin",
+      "leggings": "netherite_leggings; name=&ePearPants; ench=protection:4,swift_sneak:3,unbreaking:3,mending:1; trim=rib:resin",
+      "boots": "netherite_boots; name=&eManeSpeed; ench=protection:4,feather_falling:4,unbreaking:3,mending:1; trim=rib:resin",
+      "offhand": "-",
+      "hotbar": [
+        "netherite_spear; name=&eManespear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,knockback:1,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "wind_charge*64",
+        "potion; potion=strong_swiftness",
+        "cobweb*64",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "firework_rocket*64; flight=3",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "cooked_beef*64"
+      ]
+    },
+    "theobaldthebird": {
+      "name": "TheobaldTheBird",
+      "category": "Deuteragonist",
+      "description": "TNT-cart specialist: web, rail, cart, ignite.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=sentry:gold",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=sentry:gold",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=sentry:gold",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3; trim=sentry:gold",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "cobweb*64",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
+        "rail*64",
+        "tnt_minecart",
+        "flint_and_steel; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "arrow*64",
+        "tnt_minecart",
+        "tnt_minecart",
+        "tnt_minecart",
+        "tnt_minecart",
+        "tnt_minecart",
+        "tnt_minecart",
+        "tnt_minecart",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "itzrealme": {
+      "name": "ItzRealMe",
+      "category": "Assassin",
+      "description": "Pursuit: long pearls, rod grabs, hidden mace.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "fishing_rod; ench=unbreaking:3,mending:1",
+        "snowball*16",
+        "cobweb*64",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "wind_charge*64",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "flowtives": {
+      "name": "Flowtives",
+      "category": "Assassin",
+      "description": "Defensive close-range control.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "cobweb*64",
+        "snowball*16",
+        "splash_potion; potion=strong_healing",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "water_bucket"
+      ],
+      "inventory": [
+        "splash_potion; potion=strong_healing",
+        "splash_potion; potion=strong_healing",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "swight": {
+      "name": "Swight",
+      "category": "Assassin",
+      "description": "Axe and shield pressure, bow for runners.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "water_bucket",
+        "cobweb*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "arrow*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "eggchan": {
+      "name": "Eggchan",
+      "category": "Deuteragonist",
+      "description": "Wemmbu's partner: elytra and the bow 'How did you die to me'.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "bow; name=&dHow did you die to me; ench=power:5,punch:2,flame:1,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "arrow*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "wind_charge*64",
+        "tnt_minecart"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "lomedy": {
+      "name": "Lomedy",
+      "category": "Deuteragonist",
+      "description": "Two maces and the Incinerator.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "mace; ench=breach:4,unbreaking:3,mending:1",
+        "netherite_axe; name=&cIncinerator; ench=sharpness:5,unbreaking:3,mending:1",
+        "wind_charge*64",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "mapicc": {
+      "name": "Mapicc",
+      "category": "Deuteragonist",
+      "description": "Spear and elytra charges.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "jaden_man": {
+      "name": "Jaden_MAN",
+      "category": "Tritagonist",
+      "description": "Pirate leader: mace, trident, sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "trident; ench=riptide:3,impaling:5,unbreaking:3,mending:1",
+        "wind_charge*64",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "oak_boat",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "reinadrop": {
+      "name": "ReinaDrop",
+      "category": "Tritagonist",
+      "description": "Trident, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "trident; ench=loyalty:3,impaling:5,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "water_bucket",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "arrow*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "jumperwho": {
+      "name": "JumperWho",
+      "category": "Tritagonist",
+      "description": "Elytra, fishing rod, sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "fishing_rod; ench=unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "minutetech": {
+      "name": "MinuteTech",
+      "category": "Tritagonist",
+      "description": "Mace, spear and elytra.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "shield; ench=unbreaking:3,mending:1"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "wifies": {
+      "name": "Wifies",
+      "category": "Tritagonist",
+      "description": "Elytra, fishing rod, sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "fishing_rod; ench=unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "clownpierce": {
+      "name": "ClownPierce",
+      "category": "Antagonist",
+      "description": "King of the Nether: two maces and a sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=snout:netherite",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=snout:netherite",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=snout:netherite",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3; trim=snout:netherite",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "mace; ench=breach:4,unbreaking:3,mending:1",
+        "wind_charge*64",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "fire_charge*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "lettucek": {
+      "name": "LettuceK",
+      "category": "Antagonist",
+      "description": "Founder of LAW: mace, elytra, sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "shoebilly": {
+      "name": "ShoeBilly",
+      "category": "Antagonist",
+      "description": "Nether commander: mace, spear, elytra.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "wind_charge*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "shield; ench=unbreaking:3,mending:1"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "saparata": {
+      "name": "Saparata",
+      "category": "Antagonist",
+      "description": "Cindercrest commander: crossbow, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "arrow*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "cobweb*64",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "jamatop": {
+      "name": "JamatoP",
+      "category": "Antagonist",
+      "description": "Former NULL leader: sword, axe, shield.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "cobweb*64",
+        "water_bucket",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "arrow*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "princezam": {
+      "name": "PrinceZam",
+      "category": "Antagonist",
+      "description": "First empire: bow, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1; trim=wayfinder:gold",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1; trim=wayfinder:gold",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3; trim=wayfinder:gold",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3; trim=wayfinder:gold",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "arrow*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "water_bucket",
+        "cobweb*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "ashswagg": {
+      "name": "Ashswagg",
+      "category": "Antagonist",
+      "description": "Invisible Mafia leader: elytra, rod, sword.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "fishing_rod; ench=unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "potion; potion=long_invisibility"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "antaggg": {
+      "name": "antaggg",
+      "category": "Antagonist",
+      "description": "Crossbow, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "arrow*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "cobweb*64",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "theg0dofwar": {
+      "name": "TheG0DofWar",
+      "category": "Antagonist",
+      "description": "Elytra, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "shield; ench=unbreaking:3,mending:1",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "wind_charge*64",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "deputy_ace": {
+      "name": "Deputy_Ace",
+      "category": "Antagonist",
+      "description": "LAW second-in-command: bow, sword, axe.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "arrow*64",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "cobweb*64",
+        "water_bucket"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "yungyx": {
+      "name": "yungyx",
+      "category": "Antagonist",
+      "description": "Sword, axe, shield.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
+        "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1",
+        "cobweb*64",
+        "water_bucket",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "bow; ench=power:5,punch:1,flame:1,unbreaking:3,mending:1",
+        "arrow*64"
+      ],
+      "inventory": [
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ]
+    },
+    "the_wraith": {
+      "name": "The Wraith",
+      "category": "Special",
+      "description": "Always invisible: only armour and held items give it away.",
+      "helmet": "netherite_helmet; ench=protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1",
+      "chestplate": "netherite_chestplate; ench=protection:4,unbreaking:3,mending:1",
+      "leggings": "netherite_leggings; ench=protection:4,unbreaking:3,mending:1,swift_sneak:3",
+      "boots": "netherite_boots; ench=protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3",
+      "offhand": "totem_of_undying",
+      "hotbar": [
+        "trident; ench=riptide:3,impaling:5,unbreaking:3,mending:1",
+        "mace; ench=density:5,wind_burst:1,unbreaking:3,mending:1",
+        "elytra; ench=unbreaking:3,mending:1",
+        "firework_rocket*64; flight=3",
+        "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
+        "water_bucket",
+        "tnt_minecart",
+        "golden_apple*64",
+        "ender_pearl*16"
+      ],
+      "inventory": [
+        "arrow*64",
+        "rail*64",
+        "flint_and_steel",
+        "totem_of_undying",
+        "totem_of_undying",
+        "golden_apple*64",
+        "ender_pearl*16",
+        "experience_bottle*64",
+        "cooked_beef*64"
+      ],
+      "effects": [
+        "invisibility:0"
+      ]
+    }
+  }
+}
