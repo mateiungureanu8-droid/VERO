@@ -53,6 +53,9 @@ public final class Strikes {
     }
 
     public static void register() {
+        // You never take damage from your own strikes.
+        net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.ALLOW_DAMAGE.register((entity, source, amount) ->
+                !(source.is(net.minecraft.tags.DamageTypeTags.IS_EXPLOSION) && source.getEntity() == entity));
         UseItemCallback.EVENT.register((player, level, hand) -> {
             ItemStack stack = player.getItemInHand(hand);
             StrikeType type = typeOf(stack);
