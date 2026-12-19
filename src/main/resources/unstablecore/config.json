@@ -1,12 +1,12 @@
 {
-  "_version": 4,
+  "_version": 5,
   "kits": {
     "clear-inventory": true,
-    "cooldown-seconds": 10,
+    "cooldown-seconds": 0,
     "heal-on-kit": true
   },
   "locations": {
-    "teleport-delay-seconds": 3,
+    "teleport-delay-seconds": 0,
     "build-blocks-per-tick": 4000
   },
   "strikes": {
@@ -16,7 +16,7 @@
     "max-spawns-per-tick": 40,
     "nuke": {
       "enabled": true,
-      "cooldown-seconds": 60,
+      "cooldown-seconds": 0,
       "rings": 7,
       "gap": 5,
       "spacing": 2.5,
@@ -26,7 +26,7 @@
     },
     "stab": {
       "enabled": true,
-      "cooldown-seconds": 60,
+      "cooldown-seconds": 0,
       "power": 8.0,
       "step": 3,
       "per-tick": 3,

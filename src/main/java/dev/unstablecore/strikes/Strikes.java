@@ -84,7 +84,7 @@ public final class Strikes {
         BlockPos pos = ((BlockHitResult) hit).getBlockPos();
         double x = pos.getX() + 0.5, y = pos.getY() + 1, z = pos.getZ() + 0.5;
         if (!p.isCreative()) stack.shrink(1);
-        mine.put(type, now + Config.i("strikes." + type.id + ".cooldown-seconds", 30) * 1000L);
+        mine.put(type, now + Config.i("strikes." + type.id + ".cooldown-seconds", 0) * 1000L);
         p.sendSystemMessage(Text.msg("&6" + type.title + " incoming!"));
         launch(p, (ServerLevel) p.level(), type, x, y, z);
     }

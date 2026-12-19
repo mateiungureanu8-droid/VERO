@@ -61,7 +61,7 @@ public final class Kits {
 
     /** Seconds before this player may take another kit. */
     public static long cooldownLeft(ServerPlayer p) {
-        long cd = Config.i("kits.cooldown-seconds", 10) * 1000L;
+        long cd = Config.i("kits.cooldown-seconds", 0) * 1000L;
         Long last = LAST.get(p.getUUID());
         if (last == null) return 0;
         long left = last + cd - System.currentTimeMillis();

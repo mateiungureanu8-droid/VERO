@@ -159,7 +159,7 @@ public final class Locations {
             p.sendSystemMessage(Text.msg("&e" + loc.name + " &7isn't placed yet. Stand where you want it and run &f/locatie set " + loc.id));
             return;
         }
-        int delay = Math.max(0, Config.i("locations.teleport-delay-seconds", 3));
+        int delay = Math.max(0, Config.i("locations.teleport-delay-seconds", 0));
         if (delay == 0) {
             go(p, loc);
             return;
