@@ -17,8 +17,13 @@ No IntelliJ? Open a terminal in this folder and run `gradlew.bat build` (Windows
 - /kit list, /kit <name>          e.g. /kit wemmbu
 - /skyfall, /skyfall give <nuke|stab> [amount]   then cast the rod at a block
 - /locatie list, /locatie <id>    travel
-- /locatie build <id>             builds the place where you stand
 - /locatie set <id>               save where you stand
+
+## Maps
+Unzip a downloaded map into .minecraft/config/unstablecore/maps/<slot>/ (the folder with level.dat and region/).
+Slots: capital_city, mafia_city, null_capital, null_end_base, law_hq, far_lands, civil_war, tournament, experience, map1, map2, map3.
+Restart the world: the map is copied into its own far-away world, then /locatie <slot> takes you there.
+
 - /unstablecore reload
 
 Settings: .minecraft/config/unstablecore/ (kits.json, locations.json, config.json).

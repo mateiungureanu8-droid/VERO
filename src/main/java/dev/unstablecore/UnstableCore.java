@@ -41,6 +41,7 @@ public final class UnstableCore implements ModInitializer {
     @Override
     public void onInitialize() {
         LOG.info("UnstableCore initializing");
+        ServerLifecycleEvents.SERVER_STARTING.register(dev.unstablecore.maps.Maps::install);
         ServerLifecycleEvents.SERVER_STARTED.register(s -> {
             server = s;
             reload();
@@ -62,6 +63,7 @@ public final class UnstableCore implements ModInitializer {
         Config.settings = Config.load("config.json");
         Kits.load();
         Locations.load();
+        dev.unstablecore.maps.Maps.addLocations();
     }
 
     // ------------------------------------------------------------------ commands
@@ -82,9 +84,6 @@ public final class UnstableCore implements ModInitializer {
                 .then(literal("set").then(argument("id", StringArgumentType.word())
                         .suggests((c, b) -> SharedSuggestionProvider.suggest(locIds(), b))
                         .executes(UnstableCore::locSet)))
-                .then(literal("build").then(argument("id", StringArgumentType.word())
-                        .suggests((c, b) -> SharedSuggestionProvider.suggest(locIds(), b))
-                        .executes(UnstableCore::locBuild)))
                 .then(literal("remove").then(argument("id", StringArgumentType.word())
                         .suggests((c, b) -> SharedSuggestionProvider.suggest(locIds(), b))
                         .executes(UnstableCore::locRemove)))
@@ -180,15 +179,6 @@ public final class UnstableCore implements ModInitializer {
         ServerPlayer p = c.getSource().getPlayerOrException();
         Locations.Loc loc = Locations.set(p, StringArgumentType.getString(c, "id"));
         ok(c, "&aSaved &6" + loc.name + " &ahere.");
-        return 1;
-    }
-
-    private static int locBuild(CommandContext<CommandSourceStack> c) throws CommandSyntaxException {
-        ServerPlayer p = c.getSource().getPlayerOrException();
-        String id = StringArgumentType.getString(c, "id");
-        Locations.Loc loc = Locations.find(id);
-        if (loc == null) return fail(c, "&cNo location '" + id + "'.");
-        Locations.build(p, loc);
         return 1;
     }
 

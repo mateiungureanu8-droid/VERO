@@ -31,7 +31,7 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * Named locations. Names, templates and block palettes come from config/unstablecore/locations.json.
+ * Named locations: downloaded maps (see Maps) and spots saved with /locatie set.
  * Where each one actually is gets saved per world, in <world>/unstablecore_locations.json.
  */
 public final class Locations {
@@ -58,18 +58,6 @@ public final class Locations {
 
     public static void load() {
         LOCS.clear();
-        JsonObject root = Config.load("locations.json");
-        JsonObject defs = root.has("locations") ? root.getAsJsonObject("locations") : new JsonObject();
-        for (Map.Entry<String, JsonElement> e : defs.entrySet()) {
-            if (!e.getValue().isJsonObject()) continue;
-            JsonObject o = e.getValue().getAsJsonObject();
-            Map<String, String> pal = new HashMap<>();
-            if (o.has("palette") && o.get("palette").isJsonObject()) {
-                for (Map.Entry<String, JsonElement> p : o.getAsJsonObject("palette").entrySet()) pal.put(p.getKey(), p.getValue().getAsString());
-            }
-            String id = e.getKey().toLowerCase(Locale.ROOT);
-            LOCS.put(id, new Loc(id, s(o, "name", id), s(o, "category", "Other"), s(o, "description", ""), s(o, "template", null), pal));
-        }
         // positions saved in this world
         Path file = worldFile();
         if (file != null && Files.exists(file)) {
@@ -121,6 +109,16 @@ public final class Locations {
 
     private static double round(double v) { return Math.round(v * 100.0) / 100.0; }
 
+    /** A downloaded map, in its own world. */
+    public static void addMap(String id, String name, String dim, double x, double y, double z) {
+        Loc loc = new Loc(id, name, "Map", "Original map", null, new HashMap<>());
+        loc.dim = dim;
+        loc.x = x;
+        loc.y = y;
+        loc.z = z;
+        LOCS.put(id, loc);
+    }
+
     public static Collection<Loc> all() { return LOCS.values(); }
 
     public static Loc find(String q) {
@@ -156,30 +154,9 @@ public final class Locations {
         return true;
     }
 
-    public static void build(ServerPlayer p, Loc loc) {
-        if (!Builder.isTemplate(loc.template)) {
-            p.sendSystemMessage(Text.msg("&c" + loc.name + " has no template (arena, prison, castle, city, platform)."));
-            return;
-        }
-        ServerLevel level = (ServerLevel) p.level();
-        BlockPos origin = BlockPos.containing(p.getX(), p.getY() - 1, p.getZ());
-        p.sendSystemMessage(Text.msg("&7Building &6" + loc.name + " &7(" + loc.template + ")... stand back."));
-        int[] off = Builder.build(level, loc.template, origin, loc.palette,
-                () -> p.sendSystemMessage(Text.msg("&aFinished &6" + loc.name + "&a. Travel with &f/locatie " + loc.id)));
-        if (off == null) return;
-        loc.dim = Cmd.dim(level);
-        loc.x = origin.getX() + off[0] + 0.5;
-        loc.y = origin.getY() + 1;
-        loc.z = origin.getZ() + off[1] + 0.5;
-        loc.yaw = 0f;
-        loc.pitch = 0f;
-        save();
-    }
-
     public static void teleport(ServerPlayer p, Loc loc) {
         if (!loc.placed()) {
-            p.sendSystemMessage(Text.msg("&e" + loc.name + " &7isn't placed yet. Stand where you want it and run &f/locatie build "
-                    + loc.id + " &7or &f/locatie set " + loc.id));
+            p.sendSystemMessage(Text.msg("&e" + loc.name + " &7isn't placed yet. Stand where you want it and run &f/locatie set " + loc.id));
             return;
         }
         int delay = Math.max(0, Config.i("locations.teleport-delay-seconds", 3));
