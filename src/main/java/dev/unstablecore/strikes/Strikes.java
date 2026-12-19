@@ -119,12 +119,12 @@ public final class Strikes {
     // ---------------------------------------------------------------- the strikes
 
     private static void rings(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        int rings = Math.max(1, Config.i("strikes.nuke.rings", 3));
-        double gap = Math.max(1, Config.d("strikes.nuke.gap", 6));
-        double spacing = Math.max(1, Config.d("strikes.nuke.spacing", 3));
-        float power = (float) Config.d("strikes.nuke.power", 4.0);
+        int rings = Math.max(1, Config.i("strikes.nuke.rings", 7));
+        double gap = Math.max(1, Config.d("strikes.nuke.gap", 5));
+        double spacing = Math.max(1, Config.d("strikes.nuke.spacing", 2.5));
+        float power = (float) Config.d("strikes.nuke.power", 5.0);
         boolean breakBlocks = Config.b("strikes.nuke.break-blocks", true);
-        double top = y + Config.d("strikes.nuke.height", 40);
+        double top = y + Config.d("strikes.nuke.height", 60);
 
         List<double[]> points = new ArrayList<>();
         points.add(new double[]{x, z});
@@ -138,7 +138,7 @@ public final class Strikes {
         }
         List<PrimedTnt> falling = new ArrayList<>();
         Iterator<double[]> it = points.iterator();
-        int perTick = Math.max(1, Config.i("strikes.max-spawns-per-tick", 25));
+        int perTick = Math.max(1, Config.i("strikes.max-spawns-per-tick", 40));
         Tasks.repeat(() -> {
             for (int i = 0; i < perTick && it.hasNext(); i++) {
                 double[] pt = it.next();
@@ -171,9 +171,9 @@ public final class Strikes {
     }
 
     private static void lance(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        float power = (float) Config.d("strikes.stab.power", 5.0);
-        double step = Math.max(1, Config.d("strikes.stab.step", 4));
-        int perTick = Math.max(1, Config.i("strikes.stab.per-tick", 2));
+        float power = (float) Config.d("strikes.stab.power", 8.0);
+        double step = Math.max(1, Config.d("strikes.stab.step", 3));
+        int perTick = Math.max(1, Config.i("strikes.stab.per-tick", 3));
         boolean breakBlocks = Config.b("strikes.stab.break-blocks", true);
         double[] cur = {y + 40};
         double bottom = -63;

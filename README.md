@@ -15,7 +15,7 @@ No IntelliJ? Open a terminal in this folder and run `gradlew.bat build` (Windows
 
 ## Commands (work in survival, no cheats needed)
 - /kit list, /kit <name>          e.g. /kit wemmbu
-- /skyfall, /skyfall give <rings|lance|needles|skulls|hounds> [amount]   then cast the rod at a block
+- /skyfall, /skyfall give <nuke|stab> [amount]   then cast the rod at a block
 - /locatie list, /locatie <id>    travel
 - /locatie build <id>             builds the place where you stand
 - /locatie set <id>               save where you stand
