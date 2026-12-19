@@ -24,7 +24,7 @@
       "inventory": [
         "netherite_spear; ench=sharpness:5,lunge:3,unbreaking:3,mending:1",
         "trident; name=&3Treasure; ench=riptide:3,unbreaking:3,mending:1",
-        "shield; ench=unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1; banner=purple|piglin:black,half_horizontal:purple,half_horizontal:purple",
         "totem_of_undying",
         "totem_of_undying",
         "golden_apple*64",
@@ -85,6 +85,7 @@
         "arrow*64"
       ],
       "inventory": [
+        "shield; ench=unbreaking:3,mending:1; banner=white|small_stripes:black,bricks:light_gray,stripe_downright:black,gradient:black,gradient_up:black,rhombus:black",
         "firework_rocket*64; flight=3",
         "wind_charge*64",
         "totem_of_undying",
@@ -109,7 +110,7 @@
         "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
         "netherite_spear; name=&6Cremator; ench=sharpness:5,fire_aspect:2,knockback:2,lunge:3,unbreaking:3,mending:1",
         "bow; name=&6Incendiary; ench=power:5,flame:1,punch:1,unbreaking:3,mending:1",
-        "shield; ench=unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1; banner=black|mojang:yellow,triangle_bottom:yellow,rhombus:black,gradient_up:red,triangles_bottom:red,triangles_bottom:yellow",
         "cobweb*64",
         "golden_apple*64",
         "ender_pearl*16",
@@ -536,6 +537,7 @@
         "fire_charge*64"
       ],
       "inventory": [
+        "shield; ench=unbreaking:3,mending:1; banner=white|guster:red,rhombus:black,small_stripes:white,gradient_up:white",
         "totem_of_undying",
         "totem_of_undying",
         "golden_apple*64",
@@ -591,7 +593,7 @@
         "wind_charge*64",
         "golden_apple*64",
         "ender_pearl*16",
-        "shield; ench=unbreaking:3,mending:1"
+        "shield; ench=unbreaking:3,mending:1; banner=black|flower:orange,triangle_top:black,circle:black,gradient_up:red,triangle_bottom:yellow,triangles_bottom:red"
       ],
       "inventory": [
         "totem_of_undying",
@@ -615,7 +617,7 @@
         "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
         "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
         "crossbow; ench=quick_charge:3,piercing:4,unbreaking:3,mending:1",
-        "shield; ench=unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1; banner=black|flower:orange,triangle_top:black,circle:black,gradient_up:red,triangle_bottom:yellow,triangles_bottom:red",
         "arrow*64",
         "golden_apple*64",
         "ender_pearl*16",
@@ -643,7 +645,7 @@
       "hotbar": [
         "netherite_sword; ench=sharpness:5,fire_aspect:2,sweeping_edge:3,looting:3,unbreaking:3,mending:1",
         "netherite_axe; ench=sharpness:5,efficiency:5,unbreaking:3,mending:1",
-        "shield; ench=unbreaking:3,mending:1",
+        "shield; ench=unbreaking:3,mending:1; banner=white|bricks:light_gray,stripe_downright:black,gradient:black,gradient_up:black,rhombus:black,square_bottom_right:black,square_top_left:black,circle:white",
         "cobweb*64",
         "water_bucket",
         "golden_apple*64",

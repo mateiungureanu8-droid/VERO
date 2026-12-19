@@ -8,7 +8,10 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.entity.BannerPattern;
+import net.minecraft.world.level.block.entity.BannerPatternLayers;
 import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.item.component.Fireworks;
@@ -93,6 +96,22 @@ public final class ItemSpec {
                     Optional<Holder.Reference<Potion>> potion = Reg.find(Registries.POTION, value);
                     if (potion.isPresent()) stack.set(DataComponents.POTION_CONTENTS, new PotionContents(potion.get()));
                     else warn(where, "unknown potion '" + value + "'");
+                }
+                case "banner" -> {
+                    // banner=base_color|pattern:color,pattern:color,...
+                    String[] bp = value.split("\\|", 2);
+                    stack.set(DataComponents.BASE_COLOR, DyeColor.byName(bp[0].trim(), DyeColor.WHITE));
+                    List<BannerPatternLayers.Layer> layers = new ArrayList<>();
+                    if (bp.length > 1) {
+                        for (String l : bp[1].split(",")) {
+                            String[] pc = l.trim().split(":");
+                            if (pc.length != 2) continue;
+                            Optional<Holder.Reference<BannerPattern>> pat = Reg.find(Registries.BANNER_PATTERN, pc[0]);
+                            if (pat.isPresent()) layers.add(new BannerPatternLayers.Layer(pat.get(), DyeColor.byName(pc[1].trim(), DyeColor.WHITE)));
+                            else warn(where, "unknown banner pattern '" + pc[0] + "'");
+                        }
+                    }
+                    stack.set(DataComponents.BANNER_PATTERNS, new BannerPatternLayers(layers));
                 }
                 case "flight" -> {
                     try {
