@@ -40,6 +40,7 @@ public final class UnstableCore implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        LOG.info("UnstableCore initializing");
         ServerLifecycleEvents.SERVER_STARTED.register(s -> {
             server = s;
             reload();
@@ -50,6 +51,8 @@ public final class UnstableCore implements ModInitializer {
             server = null;
         });
         ServerTickEvents.END_SERVER_TICK.register(s -> Tasks.tick());
+        ServerPlayConnectionEvents.JOIN.register((handler, sender, s) -> handler.getPlayer().sendSystemMessage(
+                Text.msg("&aUnstableCore is loaded. Try &f/kit list&a, &f/skyfall &aor &f/locatie list")));
         ServerPlayConnectionEvents.DISCONNECT.register((handler, s) -> Locations.forget(handler.getPlayer().getUUID()));
         Strikes.register();
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> commands(dispatcher));
