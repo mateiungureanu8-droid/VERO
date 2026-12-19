@@ -33,7 +33,6 @@ public final class Strikes {
     private Strikes() {}
 
     private static final Map<UUID, Map<StrikeType, Long>> COOLDOWNS = new HashMap<>();
-    private static int houndCounter = 0;
 
     public static ItemStack rod(StrikeType type) {
         ItemStack rod = new ItemStack(Items.FISHING_ROD);
@@ -112,23 +111,20 @@ public final class Strikes {
 
     private static void fire(ServerPlayer caster, ServerLevel level, StrikeType type, double x, double y, double z) {
         switch (type) {
-            case RINGS -> rings(caster, level, x, y, z);
-            case LANCE -> lance(caster, level, x, y, z);
-            case NEEDLES -> needles(level, x, y, z);
-            case SKULLS -> skulls(level, x, y, z);
-            case HOUNDS -> hounds(caster, level, x, y, z);
+            case NUKE -> rings(caster, level, x, y, z);
+            case STAB -> lance(caster, level, x, y, z);
         }
     }
 
     // ---------------------------------------------------------------- the strikes
 
     private static void rings(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        int rings = Math.max(1, Config.i("strikes.rings.rings", 3));
-        double gap = Math.max(1, Config.d("strikes.rings.gap", 6));
-        double spacing = Math.max(1, Config.d("strikes.rings.spacing", 3));
-        float power = (float) Config.d("strikes.rings.power", 4.0);
-        boolean breakBlocks = Config.b("strikes.rings.break-blocks", true);
-        double top = y + Config.d("strikes.rings.height", 40);
+        int rings = Math.max(1, Config.i("strikes.nuke.rings", 3));
+        double gap = Math.max(1, Config.d("strikes.nuke.gap", 6));
+        double spacing = Math.max(1, Config.d("strikes.nuke.spacing", 3));
+        float power = (float) Config.d("strikes.nuke.power", 4.0);
+        boolean breakBlocks = Config.b("strikes.nuke.break-blocks", true);
+        double top = y + Config.d("strikes.nuke.height", 40);
 
         List<double[]> points = new ArrayList<>();
         points.add(new double[]{x, z});
@@ -175,10 +171,10 @@ public final class Strikes {
     }
 
     private static void lance(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        float power = (float) Config.d("strikes.lance.power", 5.0);
-        double step = Math.max(1, Config.d("strikes.lance.step", 4));
-        int perTick = Math.max(1, Config.i("strikes.lance.per-tick", 2));
-        boolean breakBlocks = Config.b("strikes.lance.break-blocks", true);
+        float power = (float) Config.d("strikes.stab.power", 5.0);
+        double step = Math.max(1, Config.d("strikes.stab.step", 4));
+        int perTick = Math.max(1, Config.i("strikes.stab.per-tick", 2));
+        boolean breakBlocks = Config.b("strikes.stab.break-blocks", true);
         double[] cur = {y + 40};
         double bottom = -63;
         Tasks.repeat(() -> {
@@ -191,68 +187,6 @@ public final class Strikes {
         });
     }
 
-    private static void needles(ServerLevel level, double x, double y, double z) {
-        int count = Math.max(1, Config.i("strikes.needles.count", 60));
-        double radius = Config.d("strikes.needles.radius", 6);
-        double damage = Config.d("strikes.needles.damage", 6.0);
-        double top = y + Config.d("strikes.needles.height", 30);
-        int perTick = Math.max(1, Config.i("strikes.needles.per-tick", 6));
-        int[] done = {0};
-        Tasks.repeat(() -> {
-            for (int i = 0; i < perTick && done[0] < count; i++, done[0]++) {
-                double[] p = disc(x, z, radius);
-                Cmd.in(level, "summon minecraft:arrow " + Cmd.n(p[0]) + " " + Cmd.n(top) + " " + Cmd.n(p[1])
-                        + " {Motion:[0.0d,-3.0d,0.0d],damage:" + Cmd.n(damage) + "d,crit:1b,pickup:0b}");
-            }
-            return done[0] >= count;
-        });
-    }
-
-    private static void skulls(ServerLevel level, double x, double y, double z) {
-        int count = Math.max(1, Config.i("strikes.skulls.count", 25));
-        double radius = Config.d("strikes.skulls.radius", 7);
-        double top = y + Config.d("strikes.skulls.height", 30);
-        int perTick = Math.max(1, Config.i("strikes.skulls.per-tick", 3));
-        int[] done = {0};
-        Tasks.repeat(() -> {
-            for (int i = 0; i < perTick && done[0] < count; i++, done[0]++) {
-                double[] p = disc(x, z, radius);
-                boolean charged = ThreadLocalRandom.current().nextInt(4) == 0;
-                Cmd.in(level, "summon minecraft:wither_skull " + Cmd.n(p[0]) + " " + Cmd.n(top) + " " + Cmd.n(p[1])
-                        + " {Motion:[0.0d,-1.2d,0.0d],acceleration_power:0.1d,dangerous:" + (charged ? "1b" : "0b") + "}");
-            }
-            return done[0] >= count;
-        });
-    }
-
-    private static void hounds(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        int count = Math.max(1, Config.i("strikes.hounds.count", 6));
-        int seconds = Math.max(1, Config.i("strikes.hounds.seconds", 15));
-        String tag = "uc_hound_" + (houndCounter++);
-        String owner = uuidArray(caster.getUUID());
-        ServerPlayer prey = null;
-        double best = Math.pow(Config.d("strikes.hounds.search-radius", 50), 2);
-        for (ServerPlayer other : level.players()) {
-            if (other == caster || other.isCreative() || other.isSpectator()) continue;
-            double d = other.distanceToSqr(x, y, z);
-            if (d <= best) { best = d; prey = other; }
-        }
-        String anger = prey == null ? "" : ",AngryAt:" + uuidArray(prey.getUUID()) + ",AngerTime:" + (seconds * 20);
-        for (int i = 0; i < count; i++) {
-            double[] p = disc(x, z, 2.5);
-            Cmd.in(level, "summon minecraft:wolf " + Cmd.n(p[0]) + " " + Cmd.n(y + 0.2) + " " + Cmd.n(p[1])
-                    + " {Tags:[\"" + tag + "\"],Owner:" + owner + anger + ",CustomName:\"Hound\"}");
-        }
-        Cmd.in(level, "effect give @e[tag=" + tag + "] minecraft:speed " + seconds + " 2 true");
-        Cmd.in(level, "effect give @e[tag=" + tag + "] minecraft:strength " + seconds + " 1 true");
-        Cmd.in(level, "particle minecraft:cloud " + Cmd.n(x) + " " + Cmd.n(y + 1) + " " + Cmd.n(z) + " 1 0.5 1 0.02 40 force");
-        Tasks.later(seconds * 20, () -> {
-            Cmd.in(level, "execute at @e[tag=" + tag + "] run particle minecraft:smoke ~ ~0.5 ~ 0.3 0.3 0.3 0.02 15 force");
-            Cmd.in(level, "tp @e[tag=" + tag + "] ~ -200 ~");
-            Cmd.in(level, "kill @e[tag=" + tag + "]");
-        });
-    }
-
     // ---------------------------------------------------------------- helpers
 
     private static double[] disc(double x, double z, double radius) {
@@ -260,10 +194,5 @@ public final class Strikes {
         double a = r.nextDouble(0, 2 * Math.PI);
         double d = Math.sqrt(r.nextDouble()) * radius;
         return new double[]{x + Math.cos(a) * d, z + Math.sin(a) * d};
-    }
-
-    private static String uuidArray(UUID u) {
-        long m = u.getMostSignificantBits(), l = u.getLeastSignificantBits();
-        return "[I;" + (int) (m >> 32) + "," + (int) m + "," + (int) (l >> 32) + "," + (int) l + "]";
     }
 }

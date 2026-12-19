@@ -12,48 +12,24 @@
     "enabled": true,
     "range": 100,
     "warning-ticks": 30,
-    "max-spawns-per-tick": 25,
-    "rings": {
+    "max-spawns-per-tick": 40,
+    "nuke": {
       "enabled": true,
       "cooldown-seconds": 60,
-      "rings": 3,
-      "gap": 6,
-      "spacing": 3,
-      "height": 40,
-      "power": 4.0,
-      "break-blocks": true
-    },
-    "lance": {
-      "enabled": true,
-      "cooldown-seconds": 60,
+      "rings": 7,
+      "gap": 5,
+      "spacing": 2.5,
+      "height": 60,
       "power": 5.0,
-      "step": 4,
-      "per-tick": 2,
       "break-blocks": true
     },
-    "needles": {
+    "stab": {
       "enabled": true,
-      "cooldown-seconds": 30,
-      "count": 60,
-      "radius": 6,
-      "height": 30,
-      "damage": 6.0,
-      "per-tick": 6
-    },
-    "skulls": {
-      "enabled": true,
-      "cooldown-seconds": 45,
-      "count": 25,
-      "radius": 7,
-      "height": 30,
-      "per-tick": 3
-    },
-    "hounds": {
-      "enabled": true,
-      "cooldown-seconds": 30,
-      "count": 6,
-      "seconds": 15,
-      "search-radius": 50
+      "cooldown-seconds": 60,
+      "power": 8.0,
+      "step": 3,
+      "per-tick": 3,
+      "break-blocks": true
     }
   }
 }

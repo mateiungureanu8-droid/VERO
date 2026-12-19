@@ -3,11 +3,8 @@ package dev.unstablecore.strikes;
 import net.minecraft.ChatFormatting;
 
 public enum StrikeType {
-    RINGS("rings", "Ring Barrage", "TNT rains down in rings around the target."),
-    LANCE("lance", "Sky Lance", "A shaft of blasts from the sky down to bedrock."),
-    NEEDLES("needles", "Needle Rain", "A storm of fast arrows on the target."),
-    SKULLS("skulls", "Skull Volley", "Wither skulls fall on the target."),
-    HOUNDS("hounds", "Hound Drop", "Wolves land and hunt the nearest enemy.");
+    NUKE("nuke", "Nuke", "A huge ring barrage: TNT splits into rings and lands on the spot."),
+    STAB("stab", "Stab", "A shaft of powerful blasts from the sky down to bedrock.");
 
     public final String id;
     public final String title;
