@@ -25,9 +25,30 @@ public final class Config {
         Path file = dir().resolve(name);
         try {
             Files.createDirectories(dir());
-            if (!Files.exists(file)) {
+            JsonObject bundled = null;
+            try (InputStream in = Config.class.getResourceAsStream("/unstablecore/" + name)) {
+                if (in != null) {
+                    JsonElement b = JsonParser.parseReader(new java.io.InputStreamReader(in, StandardCharsets.UTF_8));
+                    if (b.isJsonObject()) bundled = b.getAsJsonObject();
+                }
+            }
+            boolean replace = !Files.exists(file);
+            if (!replace && bundled != null) {
+                // A newer mod version brings newer defaults: replace the old file (kept as .old).
+                int newV = bundled.has("_version") ? bundled.get("_version").getAsInt() : 0;
+                int oldV = 0;
+                try (Reader r = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
+                    JsonElement o = JsonParser.parseReader(r);
+                    if (o.isJsonObject() && o.getAsJsonObject().has("_version")) oldV = o.getAsJsonObject().get("_version").getAsInt();
+                } catch (RuntimeException ignored) { }
+                if (newV > oldV) {
+                    Files.copy(file, dir().resolve(name + ".old"), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+                    replace = true;
+                }
+            }
+            if (replace && bundled != null) {
                 try (InputStream in = Config.class.getResourceAsStream("/unstablecore/" + name)) {
-                    if (in != null) Files.copy(in, file);
+                    Files.copy(in, file, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
                 }
             }
             try (Reader r = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {

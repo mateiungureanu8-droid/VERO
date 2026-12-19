@@ -1,4 +1,5 @@
 {
+  "_version": 4,
   "kits": {
     "clear-inventory": true,
     "cooldown-seconds": 10,

@@ -1,4 +1,5 @@
 {
+  "_version": 4,
   "_help": "Get a kit with /kit <id>. Item format: item*amount ; name=&6Text ; ench=id:level,... ; trim=pattern:material ; potion=id ; flight=1-3. '-' = empty. Edit, then /unstablecore reload.",
   "kits": {
     "wemmbu": {
