@@ -1,5 +1,5 @@
 {
-  "_version": 5,
+  "_version": 6,
   "kits": {
     "clear-inventory": true,
     "cooldown-seconds": 0,
@@ -21,13 +21,13 @@
       "gap": 5,
       "spacing": 2.5,
       "height": 60,
-      "power": 5.0,
+      "power": 8.0,
       "break-blocks": true
     },
     "stab": {
       "enabled": true,
       "cooldown-seconds": 0,
-      "power": 8.0,
+      "power": 12.0,
       "step": 3,
       "per-tick": 3,
       "break-blocks": true

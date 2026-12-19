@@ -122,7 +122,7 @@ public final class Strikes {
         int rings = Math.max(1, Config.i("strikes.nuke.rings", 7));
         double gap = Math.max(1, Config.d("strikes.nuke.gap", 5));
         double spacing = Math.max(1, Config.d("strikes.nuke.spacing", 2.5));
-        float power = (float) Config.d("strikes.nuke.power", 5.0);
+        float power = (float) Config.d("strikes.nuke.power", 8.0);
         boolean breakBlocks = Config.b("strikes.nuke.break-blocks", true);
         double top = y + Config.d("strikes.nuke.height", 60);
 
@@ -171,7 +171,7 @@ public final class Strikes {
     }
 
     private static void lance(ServerPlayer caster, ServerLevel level, double x, double y, double z) {
-        float power = (float) Config.d("strikes.stab.power", 8.0);
+        float power = (float) Config.d("strikes.stab.power", 12.0);
         double step = Math.max(1, Config.d("strikes.stab.step", 3));
         int perTick = Math.max(1, Config.i("strikes.stab.per-tick", 3));
         boolean breakBlocks = Config.b("strikes.stab.break-blocks", true);
