@@ -53,9 +53,6 @@ public final class Strikes {
     }
 
     public static void register() {
-        // You never take damage from your own strikes.
-        net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.ALLOW_DAMAGE.register((entity, source, amount) ->
-                !(source.is(net.minecraft.tags.DamageTypeTags.IS_EXPLOSION) && source.getEntity() == entity));
         UseItemCallback.EVENT.register((player, level, hand) -> {
             ItemStack stack = player.getItemInHand(hand);
             StrikeType type = typeOf(stack);
@@ -165,7 +162,7 @@ public final class Strikes {
                     double tx = tnt.getX(), ty = tnt.getY(), tz = tnt.getZ();
                     tnt.discard();
                     f.remove();
-                    level.explode(caster, tx, ty, tz, power,
+                    level.explode((net.minecraft.world.entity.Entity) null, tx, ty, tz, power,
                             breakBlocks ? Level.ExplosionInteraction.TNT : Level.ExplosionInteraction.NONE);
                 }
             }
@@ -182,7 +179,7 @@ public final class Strikes {
         double bottom = -63;
         Tasks.repeat(() -> {
             for (int i = 0; i < perTick && cur[0] >= bottom; i++) {
-                level.explode(caster, x, cur[0], z, power,
+                level.explode((net.minecraft.world.entity.Entity) null, x, cur[0], z, power,
                         breakBlocks ? Level.ExplosionInteraction.TNT : Level.ExplosionInteraction.NONE);
                 cur[0] -= step;
             }
