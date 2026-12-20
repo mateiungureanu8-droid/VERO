@@ -48,6 +48,11 @@ public final class ItemSpec {
             catch (NumberFormatException e) { warn(where, "bad amount '" + head + "'"); }
             head = head.substring(0, star).trim();
         }
+        if (head.toLowerCase(Locale.ROOT).startsWith("strike_")) {
+            var type = dev.unstablecore.strikes.StrikeType.byId(head.substring(7));
+            if (type == null) { warn(where, "unknown strike '" + head + "'"); return ItemStack.EMPTY; }
+            return dev.unstablecore.strikes.Strikes.rod(type);
+        }
         Optional<Holder.Reference<Item>> item = Reg.find(Registries.ITEM, head);
         if (item.isEmpty()) {
             warn(where, "unknown item '" + head + "'");
