@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "unstablecore",
+  "version": "${version}",
+  "name": "UnstableCore",
+  "description": "Character kits, orbital strike rods and named locations for an Unstable-style survival world.",
+  "authors": ["Matei Ungureanu"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.unstablecore.UnstableCore"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
